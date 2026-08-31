@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/948-public-attestations-signature-regression",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/948-public-attestations-signature-regression": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/948-public-attestations-signature-regression",
+    "origin"
+  ]
+}
